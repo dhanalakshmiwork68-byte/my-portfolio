@@ -1,4 +1,8 @@
 import { useRef, useState } from "react";
+import aboutPhoto from "../assets/about-photo.jpeg";
+import heroPhoto from "../assets/hero-photo.jpeg";
+import oasisInfobyteLogo from "../assets/oasis-infobyte-logo.png";
+import prodigyInfotechLogo from "../assets/prodigy-infotech-logo.svg";
 
 const profileLinks = [
   {
@@ -250,7 +254,7 @@ export default function App() {
             <div className="hero-photo-frame">
               <img
                 className="hero-photo"
-                src="/assets/hero-photo.jpeg"
+                src={heroPhoto}
                 alt="Dhanalakshmi smiling outdoors"
                 width="1024"
                 height="768"
@@ -331,7 +335,7 @@ export default function App() {
               <span className="experience-index">01</span>
               <img
                 className="company-logo"
-                src="/assets/oasis-infobyte-logo.png"
+                src={oasisInfobyteLogo}
                 alt="Oasis Infobyte logo"
                 width="64"
                 height="64"
@@ -355,7 +359,7 @@ export default function App() {
               <span className="experience-index">02</span>
               <img
                 className="company-logo company-logo--prodigy"
-                src="/assets/prodigy-infotech-logo.svg"
+                src={prodigyInfotechLogo}
                 alt="Prodigy InfoTech logo"
                 width="64"
                 height="64"
@@ -392,7 +396,7 @@ export default function App() {
             <div className="photo-frame">
               <img
                 className="about-photo"
-                src="/assets/about-photo.jpeg"
+                src={aboutPhoto}
                 alt="Dhanalakshmi playing guitar"
                 width="1366"
                 height="768"
